@@ -27,6 +27,15 @@ public class App {
         sayHello(new Dog("Dog"));
         sayHello(new Cat("Cat"));
 
+        System.out.println("=== Variable Hiding ===");
+        Child child = new Child("child name Asep");
+        child.doIt();
+
+        Parent parent = (Parent) child;
+        parent.doIt();
+
+        System.out.println(parent.name);
+
     }
 
     static void sayHello(Animal animal) {
