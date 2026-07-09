@@ -4,20 +4,25 @@ package com.example;
  * 
  *
  */
-public class Animal {
+public abstract class Animal {
    
-    String name;
+    protected String name;
+    protected int age;
 
-    Animal(String name) {
+
+    public Animal(String name, int age) {
         this.name = name;
+        this.age = age;
     }
 
-    String sound() {
-        return "Animal Sound";
+    public abstract String sound();
+        
+    public void display() {
+        System.out.println("Name: " + name + " Umur: " + age + " Tahun");
     }
 
-    String display() {
-        return "Animal " + name;
+    public void eat() {
+        System.out.println(name + " Sedang Makan");
     }
 
 }

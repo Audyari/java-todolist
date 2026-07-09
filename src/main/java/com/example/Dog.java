@@ -6,17 +6,17 @@ package com.example;
  */
 public class Dog extends Animal {
    
-    Dog(String name) {
-        super(name);
+    public Dog(String name, int age) {
+        super(name, age);
     }
    
     @Override    
-    String sound() {
-        return "Dog Animal Sound";
+    public String sound() {
+        return name + " Dog Sound Guk Guk";
     }
 
-    void scratch() {
-       System.out.println("Animal Menggogg " + name);
+    public void wagTail(){
+        System.out.println(name + " Dog Wag Tail");
     }
 
 }

@@ -1,7 +1,6 @@
 package com.example;
 
 import com.example.data.Product;
-import java.util.ArrayList;
 
 /**
  * 
@@ -10,11 +9,14 @@ import java.util.ArrayList;
 public class App {
     public static void main(String[] args) {
 
-        ArrayList<String> list = new ArrayList<>();
-        list.add("audy1");
-        list.add("audy2");
-        list.add("audy3");
-        System.out.println(list);
+        Dog dog = new Dog("Dog Kecil", 3);
+        Cat cat = new Cat("Cat Kecil", 2);
+        Bird bird = new Bird("Bird Kecil", 1);
+
+        System.out.println(dog.sound());
+        System.out.println(cat.sound());
+        System.out.println(bird.sound());
+
     }
 }
 
