@@ -9,14 +9,19 @@ import com.example.data.Product;
 public class App {
     public static void main(String[] args) {
 
-        Dog dog = new Dog("Dog Kecil", 3);
-        Cat cat = new Cat("Cat Kecil", 2);
-        Bird bird = new Bird("Bird Kecil", 1);
+        Person person = new Person("Per", 20, "Jl. Kebon Jeruk");
 
-        System.out.println(dog.sound());
-        System.out.println(cat.sound());
-        System.out.println(bird.sound());
+        System.out.println(person.getName());
+        System.out.println(person.getAge());
+        System.out.println(person.getAddress());
 
+        person.setAge(43);
+        person.setAddress("Jl. Kebon Jeruk");
+        person.setName("Audyari W");
+
+        person.display();
+
+        person.setAge(-1);
     }
 }
 
@@ -26,6 +31,6 @@ class AppSubclass extends Product {
         super(name, price);
         System.out.println("AppSubclass");
         System.out.println(super.category);
-    }        
+    }
 
 }
