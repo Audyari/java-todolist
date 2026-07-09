@@ -14,6 +14,22 @@ public class App {
         System.out.println(result);
 
         Product product = new Product("Makanan", 1000);
-        product.getProduct();
+        System.out.println(product.name);
+
+        System.out.println(product.getPrice());
+        
+        AppSubclass appSubclass = new AppSubclass("Makanan", 1000);
+        System.out.println(appSubclass.name);
+        System.out.println(appSubclass.getPrice());
     }
+}
+
+class AppSubclass extends Product {
+
+    public AppSubclass(String name, int price) {
+        super(name, price);
+        System.out.println("AppSubclass");
+        System.out.println(super.category);
+    }        
+
 }
