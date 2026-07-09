@@ -1,7 +1,7 @@
 package com.example;
 
-import com.example.util.Calculator;
 import com.example.data.Product;
+import java.util.ArrayList;
 
 /**
  * 
@@ -10,17 +10,11 @@ import com.example.data.Product;
 public class App {
     public static void main(String[] args) {
 
-        int result = Calculator.add(10, 20);
-        System.out.println(result);
-
-        Product product = new Product("Makanan", 1000);
-        System.out.println(product.name);
-
-        System.out.println(product.getPrice());
-        
-        AppSubclass appSubclass = new AppSubclass("Makanan", 1000);
-        System.out.println(appSubclass.name);
-        System.out.println(appSubclass.getPrice());
+        ArrayList<String> list = new ArrayList<>();
+        list.add("audy1");
+        list.add("audy2");
+        list.add("audy3");
+        System.out.println(list);
     }
 }
 
