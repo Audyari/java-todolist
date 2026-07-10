@@ -4,12 +4,14 @@ package com.example;
  * 
  *
  */
-public interface Pet extends Animal {
+public interface Pet {
 
-    void play();
+    default void play() {
+        System.out.println("Bermain ...dari interface Pet");
+    }
 
     default void sleep() {
-        System.out.println("Tidur ...");
+        System.out.println("Tidur ...dari interface Pet");
     }
 
 }

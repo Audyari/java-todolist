@@ -12,16 +12,9 @@ public class App {
         Dog dog = new Dog("Anjing Helli");
        
         dog.sound();
-        dog.eat();
-        
-        dog.play();
         dog.sleep();
-
-        dog.train();
-        dog.guard();
-
-        dog.display();
-        
+        dog.eat();
+        dog.play();
    }
 }
 

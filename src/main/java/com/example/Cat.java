@@ -4,7 +4,7 @@ package com.example;
  * 
  *
  */
-public class Cat implements Animal, Pet {
+public class Cat implements Animal {
    
     private String name;
          
@@ -15,11 +15,6 @@ public class Cat implements Animal, Pet {
     @Override    
     public void sound() {
         System.out.println(name + " Cat Sound");
-    }
-
-    @Override
-    public void play() {
-        System.out.println(name + " Bermain tali");
     }
 
     public void suara(){
