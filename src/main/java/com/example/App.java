@@ -8,21 +8,21 @@ import com.example.data.Product;
  */
 public class App {
     public static void main(String[] args) {
+    
+        Dog dog = new Dog("Anjing Helli");
+       
+        dog.sound();
+        dog.eat();
+        
+        dog.play();
+        dog.sleep();
 
-        Person person = new Person("Per", 20, "Jl. Kebon Jeruk");
+        dog.train();
+        dog.guard();
 
-        System.out.println(person.getName());
-        System.out.println(person.getAge());
-        System.out.println(person.getAddress());
-
-        person.setAge(43);
-        person.setAddress("Jl. Kebon Jeruk");
-        person.setName("Audyari W");
-
-        person.display();
-
-        person.setAge(-1);
-    }
+        dog.display();
+        
+   }
 }
 
 class AppSubclass extends Product {
